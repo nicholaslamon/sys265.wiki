@@ -5,3 +5,4 @@ I set up a scope, defined the router to use, and the dns server to query.
 ![Configuring the Scope for DHCP on AD01](https://user-images.githubusercontent.com/70776282/107706212-f1ed9580-6c8d-11eb-86d6-3c5876df0960.png)
 
 Thats about it, DHCP ain't hard to set up. Here's my WKS01 box resolving an address from DHCP:
+![DHCP resolving an address of WKS01](https://user-images.githubusercontent.com/70776282/107706266-0893ec80-6c8e-11eb-972c-1e46ab4cc490.png)
